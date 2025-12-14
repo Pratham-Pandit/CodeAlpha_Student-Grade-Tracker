@@ -48,7 +48,7 @@ javac StudentGradeTracker.java
 java StudentGradeTracker
 
 
-
+### ▶️ Sample Output
 Enter number of students: 3
 Enter name: Alice
 Enter grade: 85
